@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.13.0",
+  "sdk_version": "6.21.0",
   "app_id": "google-meet-connector",
   "version": "0.1.0",
   "name": "Google Meet Connector",
@@ -30,17 +30,12 @@
           "MeetAccount": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -111,8 +106,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "account_id",
               "email",
               "is_active"
@@ -124,17 +117,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -200,8 +188,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "accounts"
         ],
         "title": "AccountList",
@@ -298,17 +284,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -383,8 +364,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "space_name",
           "meeting_uri",
           "meeting_code",
@@ -430,17 +409,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -515,8 +489,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "space_name",
           "meeting_uri",
           "meeting_code",
@@ -568,17 +540,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -653,8 +620,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "space_name",
           "meeting_uri",
           "meeting_code",
@@ -740,17 +705,12 @@
           "ConferenceRecord": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -825,8 +785,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "conference_record_name",
               "space_name",
               "start_time",
@@ -839,17 +797,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -915,8 +868,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "records"
         ],
         "title": "ConferenceRecordList",
@@ -959,17 +910,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1044,8 +990,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "conference_record_name",
           "space_name",
           "start_time",
@@ -1099,17 +1043,12 @@
           "Participant": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1184,8 +1123,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "participant_name",
               "display_name",
               "earliest_start_time",
@@ -1198,17 +1135,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1274,8 +1206,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "participants"
         ],
         "title": "ParticipantList",
@@ -1332,17 +1262,12 @@
           "ParticipantSession": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1413,8 +1338,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "session_name",
               "start_time",
               "end_time"
@@ -1426,17 +1349,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1502,8 +1420,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "sessions"
         ],
         "title": "ParticipantSessionList",
@@ -1554,17 +1470,12 @@
           "Recording": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1635,8 +1546,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "recording_name",
               "state",
               "export_uri"
@@ -1648,17 +1557,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1724,8 +1628,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "recordings"
         ],
         "title": "RecordingList",
@@ -1774,17 +1676,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1855,8 +1752,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "recording_name",
           "state",
           "export_uri"
@@ -1909,17 +1804,12 @@
           "Transcript": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1990,8 +1880,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "transcript_name",
               "state",
               "export_uri"
@@ -2003,17 +1891,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2079,8 +1962,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "transcripts"
         ],
         "title": "TranscriptList",
@@ -2129,17 +2010,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2210,8 +2086,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "transcript_name",
           "state",
           "export_uri"
@@ -2270,17 +2144,12 @@
           "TranscriptEntry": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2355,8 +2224,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "entry_name",
               "participant_name",
               "text",
@@ -2369,17 +2236,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2445,8 +2307,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "entries"
         ],
         "title": "TranscriptEntryList",
@@ -2515,17 +2375,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2604,8 +2459,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "event_id",
           "summary",
           "meet_link",
@@ -2652,17 +2505,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2741,8 +2589,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "event_id",
           "summary",
           "meet_link",
@@ -2815,17 +2661,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2899,8 +2740,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "connected_accounts",
           "recent_conference_count",
           "notes"
@@ -2919,7 +2758,7 @@
   "signals": [],
   "schedules": [],
   "required_scopes": [],
-  "icon_size_bytes": 607,
+  "icon_size_bytes": 1037,
   "oauth": [
     {
       "provider": "google",
@@ -2960,22 +2799,15 @@
   ],
   "panels": [
     {
-      "panel_id": "secrets",
-      "slot": "right",
-      "title": "Secrets",
-      "tree": {},
-      "icon": "KeyRound",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
       "panel_id": "meet_sidebar",
       "slot": "left",
       "title": "Google Meet",
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": false
+      "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "meet_settings",
@@ -2984,7 +2816,9 @@
       "tree": {},
       "icon": "Settings",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     }
   ]
 }
